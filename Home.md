@@ -61,6 +61,14 @@ Specifies that the message is a debug message. Debug messages only get logged if
 
 Debug messages only get logged if this parameter is set to $true in the config XML file.
 
+## LogDateFormat
+
+Date format, as expected by `Get-Date -Format`. Default: 'yyyy-MM-dd'
+
+## LogTimeFormat
+
+Time format, as expected by `Get-Date -Format`. Default: 'HH:mm:ss.fff'
+
 # Examples
 
 ```posh
